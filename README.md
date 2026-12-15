@@ -44,6 +44,10 @@ export default defineConfig([
 
 ```
 
+## Deployment
+
+The app is deployed to GitHub Pages at https://tahoshin12345.github.io/lab1/. Pushing to `main` triggers the deployment workflow.
+
 You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
 
 ```js

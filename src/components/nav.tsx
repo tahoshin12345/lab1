@@ -1,6 +1,6 @@
 import { NavLink } from 'react-router-dom'
-import './nav.css'
-import { useTheme } from './theme-context'
+import '../styles/nav.css'
+import { useTheme } from '../theme-context'
 
 function Nav() {
     const { theme, toggleTheme } = useTheme()

@@ -1,7 +1,7 @@
-import Header from "./header";
-import Nav from "./nav";
-import Footer from "./footer";
-import "./products.css";
+import Header from "../components/header";
+import Nav from "../components/nav";
+import Footer from "../components/footer";
+import "../styles/products.css";
 
 function Products() {
     return (

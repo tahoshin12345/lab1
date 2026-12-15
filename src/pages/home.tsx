@@ -1,7 +1,7 @@
-import Header from './header';
-import Nav from './nav';
-import Footer from './footer';
-import './home.css';
+import Header from '../components/header';
+import Nav from '../components/nav';
+import Footer from '../components/footer';
+import '../styles/home.css';
 
 function Home() {
     return (
