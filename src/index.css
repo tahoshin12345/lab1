@@ -1,0 +1,28 @@
+.app-theme {
+  --page-bg: #f8fafc;
+  --surface-bg: #fff;
+  --text-color: #1f2937;
+  --border-color: #e5e7eb;
+  --nav-bg: #1f2937;
+  --nav-text: #f9fafb;
+  --nav-hover: #374151;
+  --nav-active-bg: #f9fafb;
+  --nav-active-text: #111827;
+
+  min-height: 100vh;
+  color: var(--text-color);
+  background-color: var(--page-bg);
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.app-theme--dark {
+  --page-bg: #111827;
+  --surface-bg: #1f2937;
+  --text-color: #f3f4f6;
+  --border-color: #374151;
+  --nav-bg: #030712;
+  --nav-text: #f3f4f6;
+  --nav-hover: #1f2937;
+  --nav-active-bg: #374151;
+  --nav-active-text: #fff;
+}
